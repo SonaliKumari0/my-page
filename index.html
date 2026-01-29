@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonali Kumari - Portfolio</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Gradient Blobs -->
+    <div class="gradient-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <a href="./index.html" class="home-btn" aria-label="Home">
+        <i class="fas fa-home"></i>
+    </a>
+    <a href="assets\Sonali.pdf" target="_blank" class="download-btn" aria-label="Download Resume">
+        <i class="fas fa-download"></i>
+    </a>
+    
+    <!-- Theme Toggle -->
+    <button class="theme-toggle" aria-label="Toggle Theme">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Enhanced 3D Hero Section -->
+        <header class="portfolio-header hero-3d">
+            <div class="hero-content">
+                <div class="profile-section-3d">
+                    <div class="floating-avatar">
+                        <div class="avatar-glow"></div>
+                        <div class="profile-image-wrapper">
+                            <img src="./assets/mine.jpg" alt="Sonali Kumari" class="profile-image" onerror="this.src='https://via.placeholder.com/190?text=SK'">
+                            <div class="status-indicator"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-info-3d">
+                        <div class="greeting-text">Hello, I'm</div>
+                        <h1 class="profile-name glitch-text" data-text="Sonali Kumari">Sonali Kumari</h1>
+                        <p class="profile-title typing-effect">Database Administrator | Software Engineer</p>
+                        <p class="profile-tagline">Coding your dreams into reality, one pixel at a time</p>
+                        
+                        <div class="profile-meta-3d">
+                            <span class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i> Bangalore, India
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-birthday-cake"></i> 02 Mar 2003
+                            </span>
+                            <span class="meta-item availability">
+                                <i class="fas fa-circle"></i> Open to opportunities
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="header-actions-3d">
+                    <div class="social-links-floating">
+                        <a href="https://github.com/SonaliKumari0" target="_blank" class="social-btn-3d" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                            <span class="tooltip">GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sonalikumari02/" target="_blank" class="social-btn-3d" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                            <span class="tooltip">LinkedIn</span>
+                        </a>
+                        <a href="https://www.hackerrank.com/profile/sonaligupta_0219" target="_blank" class="social-btn-3d" aria-label="HackerRank">
+                            <i class="fab fa-hackerrank"></i>
+                            <span class="tooltip">HackerRank</span>
+                        </a>
+                        <a href="mailto:sonali09245@gmail.com" class="social-btn-3d" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                            <span class="tooltip">Email</span>
+                        </a>
+                    </div>
+                    
+                    <div class="action-buttons-3d">
+                        <a href="https://www.linkedin.com/in/sonalikumari02/" target="_blank" class="btn-3d btn-primary-3d">
+                            <span class="btn-content">
+                                <i class="fab fa-linkedin"></i>
+                                <span>Connect</span>
+                            </span>
+                            <span class="btn-glow"></span>
+                        </a>
+                        <a href="./assets/Sonali.pdf" target="_blank" class="btn-3d btn-secondary-3d">
+                            <span class="btn-content">
+                                <i class="fas fa-download"></i>
+                                <span>Resume</span>
+                            </span>
+                            <span class="btn-glow"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Floating Laptop Illustration -->
+            <div class="floating-laptop">
+                <div class="laptop-screen">
+                    <div class="code-lines">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs-navigation">
+            <button class="tab-btn active" data-tab="about">
+                <i class="fas fa-user"></i>
+                <span>About</span>
+            </button>
+            <button class="tab-btn" data-tab="skills">
+                <i class="fas fa-code"></i>
+                <span>Skills</span>
+            </button>
+            <button class="tab-btn" data-tab="projects">
+                <i class="fas fa-project-diagram"></i>
+                <span>Projects</span>
+            </button>
+            <button class="tab-btn" data-tab="experience">
+                <i class="fas fa-briefcase"></i>
+                <span>Experience</span>
+            </button>
+            <button class="tab-btn" data-tab="education">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Education</span>
+            </button>
+            <button class="tab-btn" data-tab="certificates">
+                <i class="fas fa-certificate"></i>
+                <span>Certificates</span>
+            </button>
+            <button class="tab-btn" data-tab="contact">
+                <i class="fas fa-phone"></i>
+                <span>Contact</span>
+            </button>
+        </nav>
+
+        <!-- Content Sections -->
+        <main class="content-container">
+            <!-- About Section -->
+            <section class="tab-content active" id="about">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">👋</span>
+                        About Me 
+                    </h2>
+                    <div class="about-content">
+                        <div class="highlight-box">
+                            <h3>🚀 Results-Driven Tech Enthusiast</h3>
+                            <p>Passionate about transforming complex challenges into elegant solutions</p>
+                        </div>
+                        <p>I pride myself on being the go-to developer who not only tackles challenges head-on but also turns them into success stories. My superpower? Getting things done, no matter the complexity or technology involved.</p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <i class="fas fa-briefcase"></i>
+                                <div class="stat-content">
+                                    <div class="stat-number" data-target="7">0+</div>
+                                    <div class="stat-label">Months Experience</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-code"></i>
+                                <div class="stat-content">
+                                    <div class="stat-number" data-target="15">0+</div>
+                                    <div class="stat-label">Technologies</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <div class="stat-content">
+                                    <div class="stat-number" data-target="10">0+</div>
+                                    <div class="stat-label">Certifications</div>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-building"></i>
+                                <div class="stat-content">
+                                    <div class="stat-number" data-target="3">0</div>
+                                    <div class="stat-label">Companies</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p>From cracking codes to crafting seamless implementations, I'm the resourceful professional who thrives on delivering results. Whether it's Python, PostgreSQL, SQL, or diving into Django and Flutter, my versatility spans across a rich array of technologies.</p>
+                        
+                        <p>I also master HTML, CSS, JavaScript, TailwindCSS, and am well-versed in Adobe Illustrator, Photoshop, and Canva. My expertise extends to Generative AI, ML, WordPress, and digital marketing strategies including Facebook Ad Campaigns and technical blog writing.</p>
+                        
+                        <div class="quote-box">
+                            <i class="fas fa-quote-left"></i>
+                            <p>Always learning, always innovating, and always delivering.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="tab-content" id="skills">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">💻</span>
+                        Technical Skills
+                    </h2>
+                    
+                    <div class="skills-category">
+                        <div class="category-header">
+                            <i class="fas fa-terminal"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fas fa-database"></i>
+                                <span>SQL</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-code"></i>
+                                <span>C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <div class="category-header">
+                            <i class="fas fa-server"></i>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge advanced">
+                                <i class="fas fa-database"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fas fa-database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-database"></i>
+                                <span>Oracle</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-database"></i>
+                                <span>MS SQL Server</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <div class="category-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fab fa-python"></i>
+                                <span>Django</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-bootstrap"></i>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-wind"></i>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <div class="category-header">
+                            <i class="fas fa-tools"></i>
+                            <h3>Tools & Technologies</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Power BI</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-git-alt"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fas fa-code"></i>
+                                <span>VS Code</span>
+                            </div>
+                            <div class="skill-badge advanced">
+                                <i class="fab fa-linux"></i>
+                                <span>Linux</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fab fa-figma"></i>
+                                <span>Figma</span>
+                            </div>
+                            <div class="skill-badge intermediate">
+                                <i class="fas fa-palette"></i>
+                                <span>Canva</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-legend">
+                        <span><span class="legend-dot advanced"></span> Advanced</span>
+                        <span><span class="legend-dot intermediate"></span> Intermediate</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="tab-content" id="projects">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">🚀</span>
+                        Featured Projects
+                    </h2>
+                    
+                    <div class="projects-grid">
+                        <!-- Project 1: Doc Scheduler -->
+                        <div class="project-card" data-tilt>
+                            <div class="project-image">
+                                <img src="./assets/docsched.jpg" alt="Doc Scheduler Project" onerror="this.src='https://via.placeholder.com/400x230?text=Doc+Scheduler'">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" target="_blank" class="project-link" aria-label="View Live">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" target="_blank" class="project-link" aria-label="View Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-category">Healthcare Tech</div>
+                                <h3 class="project-title">Doc Scheduler</h3>
+                                <p class="project-description">
+                                    An innovative Doctor Appointment Management System designed to streamline and automate the process of scheduling medical appointments. This system bridges the gap between healthcare providers and patients by offering a seamless, efficient, and user-friendly platform.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-badge-mini">React.js</span>
+                                    <span class="tech-badge-mini">Express.js</span>
+                                    <span class="tech-badge-mini">Node.js</span>
+                                    <span class="tech-badge-mini">MongoDB</span>
+                                    <span class="tech-badge-mini">Figma</span>
+                                    <span class="tech-badge-mini">Git</span>
+                                </div>
+                                <div class="project-footer">
+                                    <div class="project-stats">
+                                        <span><i class="fas fa-code"></i> Full Stack</span>
+                                        <span><i class="fas fa-calendar"></i> 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 2: Movie Booking System -->
+                        <div class="project-card" data-tilt>
+                            <div class="project-image">
+                                <img src="./assets/Movieticket.jpg" alt="Movie Booking System" onerror="this.src='https://via.placeholder.com/400x230?text=Movie+Booking'">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="https://movieticketapp-fual.onrender.com/" target="_blank" class="project-link" aria-label="View Live">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="https://github.com/SonaliKumari0/movies" target="_blank" class="project-link" aria-label="View Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-category">Entertainment</div>
+                                <h3 class="project-title">Movie Booking Web Application</h3>
+                                <p class="project-description">
+                                    Built a comprehensive movie ticket booking system with user authentication, interactive seat selection, showtime management, and robust database integration. Features include real-time seat availability and secure payment processing.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-badge-mini">Django</span>
+                                    <span class="tech-badge-mini">Python</span>
+                                    <span class="tech-badge-mini">PostgreSQL</span>
+                                    <span class="tech-badge-mini">HTML/CSS</span>
+                                    <span class="tech-badge-mini">JavaScript</span>
+                                    <span class="tech-badge-mini">Bootstrap</span>
+                                </div>
+                                <div class="project-footer">
+                                    <div class="project-stats">
+                                        <span><i class="fas fa-code"></i> Backend</span>
+                                        <span><i class="fas fa-calendar"></i> 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 3: Sales Analysis Dashboard -->
+                        <div class="project-card" data-tilt>
+                            <div class="project-image">
+                                <img src="./assets/powerbi.jpg" alt="Sales Analysis Dashboard" onerror="this.src='https://via.placeholder.com/400x230?text=Power+BI+Dashboard'">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="https://github.com/SonaliKumari0/PowerBI" target="_blank" class="project-link" aria-label="View Live">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="https://github.com/SonaliKumari0/PowerBI" target="_blank" class="project-link" aria-label="View Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-category">Data Analytics</div>
+                                <h3 class="project-title">Sales Analysis Dashboard</h3>
+                                <p class="project-description">
+                                    Created an interactive Power BI dashboard to analyze sales trends, track KPIs, and visualize regional performance metrics. Includes drill-down capabilities, dynamic filters, and automated reporting features for data-driven decision making.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-badge-mini">Power BI</span>
+                                    <span class="tech-badge-mini">DAX</span>
+                                    <span class="tech-badge-mini">SQL</span>
+                                    <span class="tech-badge-mini">Excel</span>
+                                    <span class="tech-badge-mini">Data Modeling</span>
+                                </div>
+                                <div class="project-footer">
+                                    <div class="project-stats">
+                                        <span><i class="fas fa-chart-bar"></i> Analytics</span>
+                                        <span><i class="fas fa-calendar"></i> 2024</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 4: Learning Management System -->
+                        <div class="project-card" data-tilt>
+                            <div class="project-image">
+                                <img src="./assets/lms.jpg" alt="Learning Management System" onerror="this.src='https://via.placeholder.com/400x230?text=LMS'">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="#" target="_blank" class="project-link" aria-label="View Live">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="#" target="_blank" class="project-link" aria-label="View Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-category">EdTech Platform</div>
+                                <h3 class="project-title">Learning Management System</h3>
+                                <p class="project-description">
+                                    Contributed to a dynamic platform built on the MERN stack and Tailwind CSS. My role involved developing APIs and redesigning the UI/UX, enhancing the user experience across the comprehensive dashboard with modern design principles.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-badge-mini">React.js</span>
+                                    <span class="tech-badge-mini">Express.js</span>
+                                    <span class="tech-badge-mini">Node.js</span>
+                                    <span class="tech-badge-mini">MongoDB</span>
+                                    <span class="tech-badge-mini">Tailwind CSS</span>
+                                    <span class="tech-badge-mini">Postman</span>
+                                </div>
+                                <div class="project-footer">
+                                    <div class="project-stats">
+                                        <span><i class="fas fa-users"></i> Team Project</span>
+                                        <span><i class="fas fa-calendar"></i> 2023</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Project 5: Personal Portfolio -->
+                        <div class="project-card" data-tilt>
+                            <div class="project-image">
+                                <img src="./assets/portfolio.png" alt="Personal Portfolio" onerror="this.src='https://via.placeholder.com/400x230?text=Portfolio'">
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <a href="./index.html" target="_blank" class="project-link" aria-label="View Live">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                        <a href="https://github.com/SonaliKumari0/Portfolio-" target="_blank" class="project-link" aria-label="View Code">
+                                            <i class="fab fa-github"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-category">Personal Branding</div>
+                                <h3 class="project-title">Professional Portfolio Website</h3>
+                                <p class="project-description">
+                                    Your Gateway to My Professional World. More than just a portfolio—it's an interactive space where professionals can get to know me better. Inspired by the clean, classy design of LinkedIn, featuring elegant styles and essential details about my work, skills, and experiences.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-badge-mini">HTML5</span>
+                                    <span class="tech-badge-mini">CSS3</span>
+                                    <span class="tech-badge-mini">JavaScript</span>
+                                    <span class="tech-badge-mini">Tailwind CSS</span>
+                                    <span class="tech-badge-mini">Figma</span>
+                                    <span class="tech-badge-mini">Git</span>
+                                </div>
+                                <div class="project-footer">
+                                    <div class="project-stats">
+                                        <span><i class="fas fa-star"></i> Featured</span>
+                                        <span><i class="fas fa-calendar"></i> 2025</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section class="tab-content" id="experience">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">💼</span>
+                        Professional Experience
+                    </h2>
+                    
+                    <div class="timeline">
+                        <!-- Oracle EPM Intern -->
+                        <div class="timeline-item current">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <div class="experience-badge current-badge">Current Position</div>
+                                <h3>Oracle EPM Intern</h3>
+                                <h4>IntellicoreCG Private Limited</h4>
+                                <p class="duration"><i class="far fa-calendar"></i> Feb 2026 - Present</p>
+                                <p class="location"><i class="fas fa-map-marker-alt"></i> India</p>
+                                <ul class="responsibilities">
+                                    <li>Selected for Oracle EPM Intern position based on academic background in BTech (Computer Science) and demonstrated technical skills</li>
+                                    <li>Working with Oracle Enterprise Performance Management (EPM) solutions and cloud technologies</li>
+                                    <li>Contributing to enterprise-level financial planning and analysis applications</li>
+                                </ul>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Oracle EPM</span>
+                                    <span class="tech-tag">Cloud Technologies</span>
+                                    <span class="tech-tag">Financial Systems</span>
+                                    <span class="tech-tag">Enterprise Solutions</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Database Administrator -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Database Administrator</h3>
+                                <h4>EssilorLuxottica</h4>
+                                <p class="duration"><i class="far fa-calendar"></i> Jun 2025 - Dec 2025 · 6 months</p>
+                                <p class="location"><i class="fas fa-map-marker-alt"></i> Bangalore, India (On-site)</p>
+                                <ul class="responsibilities">
+                                    <li>Managing and optimizing PostgreSQL databases for enterprise-level operations</li>
+                                    <li>Implementing database security protocols and backup strategies</li>
+                                    <li>Working with Linux-based database servers and systems administration</li>
+                                </ul>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Linux</span>
+                                    <span class="tech-tag">PgSQL</span>
+                                    <span class="tech-tag">Database Management</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Software Engineer -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h3>Software Engineer</h3>
+                                <h4>Parth Infotech Solutions Pvt. Ltd.</h4>
+                                <p class="duration"><i class="far fa-calendar"></i> Feb 2024 - Aug 2024 · 7 months</p>
+                                <p class="location"><i class="fas fa-map-marker-alt"></i> Delhi, India (Hybrid)</p>
+                                <ul class="responsibilities">
+                                    <li>Developed application software for Toll Collection System, Weigh-in Motion, HTMS and ITS equipment</li>
+                                    <li>Designed, prototyped and implemented graphical user interfaces according to requirements</li>
+                                    <li>Fixed technical problems while testing and ensuring highest quality standards</li>
+                                </ul>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Software Design</span>
+                                    <span class="tech-tag">SQL Tools</span>
+                                    <span class="tech-tag">Application Development</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section class="tab-content" id="education">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">🎓</span>
+                        Education
+                    </h2>
+                    
+                    <div class="education-grid">
+                        <div class="education-card">
+                            <div class="edu-icon">
+                                <img src="./assets/utu.jpg" alt="UTU Logo" onerror="this.src='https://via.placeholder.com/85?text=UTU'">
+                            </div>
+                            <div class="edu-content">
+                                <h4>Uttarakhand Technical University</h4>
+                                <h3>BTech in Computer Science and Engineering</h3>
+                                <p class="edu-duration"><i class="far fa-calendar"></i> 2020 - 2024</p>
+                                <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Dehradun, India</p>
+                                <span class="edu-badge">Honors</span>
+                            </div>
+                        </div>
+
+                        <div class="education-card">
+                            <div class="edu-icon">
+                                <img src="./assets/srichai.jpg" alt="Sri Chaitanya Logo" onerror="this.src='https://via.placeholder.com/85?text=SC'">
+                            </div>
+                            <div class="edu-content">
+                                <h4>Sri Chaitanya Techno School</h4>
+                                <h3>Pre-University Education (PUC)</h3>
+                                <p class="edu-duration"><i class="far fa-calendar"></i> 2020 - 2022</p>
+                                <p class="edu-location"><i class="fas fa-map-marker-alt"></i> Visakhapatnam, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certificates Section -->
+            <section class="tab-content" id="certificates">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">🏆</span>
+                        Certificates & Achievements
+                    </h2>
+                    
+                    <div class="certificates-grid">
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-database"></i></div>
+                            <h3>SQL Database</h3>
+                            <p class="cert-issuer">ONGC Foundation</p>
+                            <a href="./assets/ongc_cert.pdf" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-robot"></i></div>
+                            <h3>Python for Machine Learning</h3>
+                            <p class="cert-issuer">Great Learning</p>
+                            <a href="https://www.mygreatlearning.com/certificate/AHIYQENI" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fab fa-python"></i></div>
+                            <h3>Python 101 for Data Science</h3>
+                            <p class="cert-issuer">IBM Developer Skills Network</p>
+                            <a href="https://courses.cognitiveclass.ai/certificates/78c24d40f2424d41bd353e3f912a251a" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-code"></i></div>
+                            <h3>Python Programming</h3>
+                            <p class="cert-issuer">Technex, IIT (BHU) Varanasi</p>
+                            <a href="./assets/iit_bhu.pdf" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Full Stack Web Development</h3>
+                            <p class="cert-issuer">Ensino Research and Development</p>
+                            <a href="./assets/webd.jpeg" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fab fa-js"></i></div>
+                            <h3>JavaScript, PHP & Python</h3>
+                            <p class="cert-issuer">Udemy</p>
+                            <a href="https://www.udemy.com/certificate/UC-e6dfd13a-d393-420b-bf1f-efdf1cc2a753/" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h3>Cybersecurity Foundation</h3>
+                            <p class="cert-issuer">Paloalto Academy</p>
+                            <a href="./assets/Cybersecurity_Foundation_Student_Certificate.pdf" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
+                            <h3>Foundations: Data, Data, Everywhere</h3>
+                            <p class="cert-issuer">Grow with Google on Coursera</p>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/TVQRN53P8V9P" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+
+                        <div class="certificate-card">
+                            <div class="cert-icon"><i class="fas fa-lock"></i></div>
+                            <h3>Honeywell Cybersecurity Training</h3>
+                            <p class="cert-issuer">ICT Academy Honeywell</p>
+                            <a href="./assets/cybersecurity.jpg" target="_blank" class="cert-link">
+                                View Certificate <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="tab-content" id="contact">
+                <div class="content-card">
+                    <h2 class="section-heading">
+                        <span class="heading-icon">📞</span>
+                        Get In Touch
+                    </h2>
+                    
+                    <div class="contact-content">
+                        <div class="contact-intro">
+                            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+                        </div>
+
+                        <div class="contact-grid">
+                            <div class="contact-card-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <h3>Email</h3>
+                                <p>sonali09245@gmail.com</p>
+                                <a href="mailto:sonali09245@gmail.com" class="contact-btn">
+                                    <i class="fas fa-paper-plane"></i> Send Email
+                                </a>
+                            </div>
+
+                            <div class="contact-card-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <h3>Phone</h3>
+                                <p>+91 70043-69918</p>
+                                <a href="tel:+917004369918" class="contact-btn">
+                                    <i class="fas fa-phone-alt"></i> Call Now
+                                </a>
+                            </div>
+
+                            <div class="contact-card-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                                <h3>LinkedIn</h3>
+                                <p>@sonalikumari02</p>
+                                <a href="https://www.linkedin.com/in/sonalikumari02/" target="_blank" class="contact-btn">
+                                    <i class="fab fa-linkedin"></i> Connect
+                                </a>
+                            </div>
+
+                            <div class="contact-card-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-github"></i>
+                                </div>
+                                <h3>GitHub</h3>
+                                <p>@SonaliKumari0</p>
+                                <a href="https://github.com/SonaliKumari0" target="_blank" class="contact-btn">
+                                    <i class="fab fa-github"></i> Follow
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-footer">
+                            <p><i class="fas fa-map-marker-alt"></i> Based in Bangalore, India</p>
+                            <p><i class="fas fa-clock"></i> Available for freelance and full-time opportunities</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="portfolio-footer">
+            <p>&copy; 2025 Sonali Kumari. All rights reserved.</p>
+            <p>Built with <i class="fas fa-heart"></i> and lots of coffee</p>
+        </footer>
+    </div>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
